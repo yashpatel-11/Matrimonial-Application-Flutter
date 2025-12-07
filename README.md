@@ -1,16 +1,4 @@
-# metrimonail
 
-A new Flutter project.
+**1. Project Overview**
+The Matrimonial App is a Flutter-based mobile application designed to connect users seeking matchmaking services. It provides user authentication, profile creation, search and filter options, and basic interaction features. The goal of this project is to build a modern, secure, and user-friendly matrimonial platform with scalable backend support.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
